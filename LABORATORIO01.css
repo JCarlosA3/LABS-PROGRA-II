@@ -1,0 +1,74 @@
+/* .class  #id */
+body{
+    background-color: beige;
+}
+.TituloDePagina {
+    color: darkblue;
+    text-align: center;
+}
+.Preguntas {
+    padding: 0 200px;
+    color: darkblue;
+    text-align: left;
+}
+.Respuestas{
+    padding: 0 150px; /* paddin da espacio a lso costados*/
+    color: black;
+    text-align: justify;
+}
+
+.Subtitulo{
+    color: rgb(206, 144, 206);
+    text-align: center;
+}
+
+#QUETEPREOCUPA{
+    color: blue;
+    text-align: center;
+}
+#QUETEPREOCUPA2{
+    color: black;
+    text-align: center;
+    padding: 0 150px;
+}
+
+.links{
+    text-align: left;
+}
+
+#QUE{
+    color: black;
+    text-align: justify;
+    padding: 0 75px;
+}
+
+.Preambulos{
+    padding: 0 150px;
+    text-align: center;
+}
+
+div{
+    text-align: center;
+}
+
+ul {
+  list-style-position: inside; /*alineacion con el texto*/
+}
+
+nav ul {
+  list-style: none; /* Quita los puntos */
+  padding: 0;
+  margin: 0;
+  text-align: center; 
+}
+
+nav li {
+  display: inline;   /* pone en fila los links */
+  margin: 0 15px;    /* espacia los links*/
+}
+
+.encabezados{
+    color: darkgreen;
+    padding: 0 200px;
+    text-align: justify;
+}
